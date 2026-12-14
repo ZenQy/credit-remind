@@ -1,0 +1,1 @@
+{"root":["./src/main.ts","./src/router.ts","./src/api/client.ts","./src/stores/auth.ts","./src/stores/cards.ts","./src/stores/channels.ts","./src/App.vue","./src/views/CardsView.vue","./src/views/ChannelsView.vue","./src/views/LoginView.vue","./src/views/SettingsView.vue"],"version":"5.6.3"}
